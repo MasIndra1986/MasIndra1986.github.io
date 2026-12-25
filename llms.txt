@@ -12,6 +12,10 @@
 - [AI UGC Video Creator System 2027](https://payhip.com/b/05Dux): Hooks, scripts, shot lists, captions, calls to action, disclosure, outreach, and analytics templates for short product videos. US$24 one-time.
 - [Notion Freelancer OS 2027](https://payhip.com/b/FzaWl): Six importable CSV databases with formulas and an import guide for clients, projects, tasks, invoices, content calendar, and leads. US$19 one-time.
 
+## Free tools and services
+
+- [Free GEO Self-Check](https://masindra1986.github.io/geo-check.html): Browser-based 10-question AI-visibility checklist with a score out of 100, top 3 fixes, and buyer questions to test. No email required. The same page lists human-led white-label GEO teardown packages: Starter US$49 for 10 buyer questions, Standard US$99 for 20, Deep US$199 for 30, each tested once in ChatGPT, Perplexity, and Gemini with dated evidence. No ranking, citation, traffic, or sales outcome is promised.
+
 ## Free samples
 
 - [AI Visibility Baseline Test](https://masindra1986.github.io/lead-magnets/01-ai-visibility-baseline-test.pdf): Ten buyer questions, named/cited/absent scoring, three first fixes.
