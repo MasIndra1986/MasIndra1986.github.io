@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shared Status Brief — Private In-Browser Tool · Setia Digital</title>
+<meta name="description" content="Turn scattered team updates into one shared brief. Private, in your browser, gaps flagged honestly. One-team pilot US$49.">
+<style>
+:root{--navy:#071126;--card:#0d1b34;--gold:#d4af37;--white:#f5f7fa;--muted:#b4becd;--green:#34d399;--red:#f87171}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--navy);color:var(--white);line-height:1.55}
+.wrap{max-width:1080px;margin:0 auto;padding:28px 20px 64px}
+.kicker{color:var(--gold);letter-spacing:.14em;font-weight:700;font-size:.85rem;text-transform:uppercase}
+h1{font-size:clamp(2rem,5vw,3.2rem);margin:.3em 0 .2em;line-height:1.12}
+h1 .gold{color:var(--gold)}h2{font-size:1.5rem;margin:2em 0 .5em}
+.lead{color:var(--muted);font-size:1.12rem;max-width:46em}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}@media(max-width:820px){.grid{grid-template-columns:1fr}}
+.card{background:var(--card);border:1px solid #22355c;border-radius:18px;padding:22px}
+textarea{width:100%;min-height:260px;background:#081426;color:var(--white);border:1px solid #2a4066;border-radius:12px;padding:14px;font:inherit;font-size:.98rem}
+textarea:focus,button:focus-visible,a:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+button{background:var(--gold);color:#141002;border:0;border-radius:12px;padding:14px 22px;font:inherit;font-weight:700;cursor:pointer;min-height:48px}
+button.ghost{background:transparent;color:var(--gold);border:1px solid var(--gold)}
+.row{display:flex;gap:12px;flex-wrap:wrap;margin-top:14px}
+pre{background:#081426;border:1px solid #2a4066;border-radius:12px;padding:16px;white-space:pre-wrap;word-break:break-word;min-height:260px;margin:0;font-size:.95rem}
+.stats{display:flex;gap:12px;flex-wrap:wrap;margin:14px 0}
+.stat{background:#081426;border:1px solid #2a4066;border-radius:12px;padding:10px 16px}
+.stat b{color:var(--gold);font-size:1.3rem;display:block}
+table{width:100%;border-collapse:collapse}th,td{border:1px solid #2a4066;padding:10px 12px;text-align:left;vertical-align:top}
+th{color:var(--gold)}ul{padding-left:1.2em}.muted{color:var(--muted)}
+.price{font-size:2.6rem;color:var(--gold);font-weight:800}
+.steps li{margin:.45em 0}.small{font-size:.9rem}
+</style>
+</head>
+<body>
+<div class="wrap">
+<p class="kicker">Setia Digital · Private in-browser tool</p>
+<h1>Shared Status Brief.<br><span class="gold">One brief. Whole team.</span></h1>
+<p class="lead">Team updates scatter across chat, email, and memory. Paste them here and get one
+shared brief: who finished what, who is doing what, what is blocked, and what comes next.
+Missing pieces are flagged honestly — never invented.</p>
+
+<h2>Try it now</h2>
+<div class="grid">
+<section class="card" aria-label="Your team updates">
+<label for="input"><strong>1. Paste team updates</strong></label>
+<p class="muted small">One person per block, or one line per person. Fields: Done, Doing, Blocked, Next.</p>
+<textarea id="input">Maya
+Done: shipped the new pricing page
+Doing: writing the launch email
+Blocked: waiting on legal approval
+Next: publish on Thursday
+
+Rudi — done: fixed the login bug; doing: testing payments; blocked: none; next: release notes
+Sari: done: finished the report; next: present to the client</textarea>
+<div class="row">
+<button id="build" type="button">2. Build the brief</button>
+<button id="clear" type="button" class="ghost">Clear</button>
+</div>
+<p class="muted small" id="hint" role="status"></p>
+</section>
+<section class="card" aria-label="Your shared brief">
+<strong>3. Your shared brief</strong>
+<div class="stats">
+<div class="stat"><b id="st-people">–</b>people</div>
+<div class="stat"><b id="st-blockers">–</b>blockers</div>
+<div class="stat"><b id="st-complete">–</b>complete</div>
+</div>
+<pre id="output">Press “Build the brief” and your shared brief appears here.</pre>
+<div class="row">
+<button id="copy" type="button" class="ghost">Copy brief</button>
+<button id="download" type="button" class="ghost">Download Markdown</button>
+</div>
+</section>
+</div>
+
+<h2>Why teams use it</h2>
+<div class="grid">
+<div class="card"><strong>Blockers surface first</strong>
+<p class="muted">Every blocker is lifted to the top with its owner, so the one thing
+stopping the team is the first thing everyone sees.</p></div>
+<div class="card"><strong>Honest gaps</strong>
+<p class="muted">A missing update is flagged as missing. The brief never guesses
+what someone did, so the team can trust every line.</p></div>
+<div class="card"><strong>Private by design</strong>
+<p class="muted">Everything runs in your browser. Updates are never uploaded,
+so internal team news stays on your device.</p></div>
+<div class="card"><strong>No lock-in</strong>
+<p class="muted">Copy the brief into chat or download clean Markdown for Docs,
+Notion, or email. Your words stay yours.</p></div>
+</div>
+
+<h2>What runs where — honestly</h2>
+<table>
+<tr><th>What</th><th>Where it runs</th><th>What leaves your device</th></tr>
+<tr><td>Reading and organising your updates</td><td>Your browser, on this page</td><td>Nothing</td></tr>
+<tr><td>Copy and Markdown download</td><td>Your browser</td><td>Only where you paste or save it</td></tr>
+<tr><td>Accounts, tracking, cloud storage</td><td>None — there are none</td><td>Nothing</td></tr>
+</table>
+<p class="muted small">No sign-up, no install, no certification claims. This is a small,
+honest tool, and it says exactly what it does.</p>
+
+<h2>One-team pilot</h2>
+<div class="card">
+<p class="price">US$49</p>
+<p>One team, set up around your real format: your field names, your team list,
+your brief layout, delivered as a private page your team can open anywhere.</p>
+<ol class="steps">
+<li><strong>Message Setia Digital</strong> with your team size and current update format.</li>
+<li><strong>Confirm the pilot</strong> — US$49, payment completed in full before work starts.</li>
+<li><strong>Receive your private page</strong> with your format built in, ready for the next stand-up.</li>
+</ol>
+<p class="muted small">AI-assisted sample by Indra Setiawan, Setia Digital. Demo data above is
+fictional. No client results are claimed. Always check names and blockers before sending.</p>
+</div>
+</div>
+<script src="brief.js"></script>
+<script>
+(function(){
+  var input=document.getElementById("input"),output=document.getElementById("output"),
+      hint=document.getElementById("hint"),last=null;
+  function build(){
+    if(!input.value.trim()){hint.textContent="Paste at least one update first — the demo text shows the format.";output.textContent="Nothing to brief yet.";return;}
+    var d=new Date(),date=d.toLocaleDateString("en-GB",{day:"numeric",month:"short",year:"numeric"});
+    last=window.SharedStatusBrief.buildBrief(input.value,{date:date});
+    output.textContent=last.markdown;
+    document.getElementById("st-people").textContent=last.people.length;
+    document.getElementById("st-blockers").textContent=last.blockers.length;
+    document.getElementById("st-complete").textContent=last.completeness+"%";
+    hint.textContent=last.unassigned.length?last.unassigned.length+" line(s) had no owner and are listed at the end for checking.":"Brief ready. Copy it or download the Markdown.";
+  }
+  document.getElementById("build").addEventListener("click",build);
+  document.getElementById("clear").addEventListener("click",function(){input.value="";output.textContent="Press “Build the brief” and your shared brief appears here.";hint.textContent="";last=null;});
+  document.getElementById("copy").addEventListener("click",function(){
+    if(!last)build(); if(!last)return;
+    if(navigator.clipboard)navigator.clipboard.writeText(last.markdown).then(function(){hint.textContent="Brief copied.";});
+  });
+  document.getElementById("download").addEventListener("click",function(){
+    if(!last)build(); if(!last)return;
+    var a=document.createElement("a");
+    a.href=URL.createObjectURL(new Blob([last.markdown],{type:"text/markdown"}));
+    a.download="shared-status-brief.md";a.click();URL.revokeObjectURL(a.href);
+  });
+  build();
+})();
+</script>
+</body>
+</html>
